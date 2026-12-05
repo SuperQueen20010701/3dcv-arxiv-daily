@@ -15,7 +15,7 @@ title: Object Detection & Segmentation
 
 ## Object Detection & Segmentation
 
-_Select paper in 2026.10.04 - 2026.12.02_
+_Select paper in 2026.10.05 - 2026.12.03_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -114,4 +114,5 @@ _Select paper in 2026.10.04 - 2026.12.02_
 |**2026-10-05**|**MTOR: Generalizable AI-Generated Video Detection with Multimodal Semantics and Temporal Over-Regularity**|Hang Wang et.al.|[2610.06378](http://arxiv.org/abs/2610.06378)|N/A|
 |**2026-10-05**|**Multimodal Deep Survival Analysis for Sinkhole Susceptibility**|Lucas Yuan et.al.|[2610.06365](http://arxiv.org/abs/2610.06365)|N/A|
 |**2026-10-05**|**Encoded but Not in Control: Revealing the Grounding Gap in Vision-Language Robot Policies**|Shaohan Jiang et.al.|[2610.06235](http://arxiv.org/abs/2610.06235)|N/A|
+|**2026-12-03**|**SurgPIS: Surgical-instrument-level Instances and Part-level Semantics for Weakly-supervised Part-aware Instance Segmentation**|Meng Wei et.al.|[2507.19592](http://arxiv.org/abs/2507.19592)|N/A|
 
