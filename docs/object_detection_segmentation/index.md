@@ -15,7 +15,7 @@ title: Object Detection & Segmentation
 
 ## Object Detection & Segmentation
 
-_Select paper in 2026.10.05 - 2026.12.03_
+_Select paper in 2026.10.06 - 2026.12.03_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -106,13 +106,5 @@ _Select paper in 2026.10.05 - 2026.12.03_
 |**2026-10-06**|**Event-Driven Proactive Robot Assistance through Vision-Language Reasoning**|Fengkai Liu et.al.|[2610.08344](http://arxiv.org/abs/2610.08344)|N/A|
 |**2026-10-06**|**DIPrune: Task-Aware Token Pruning with Dual Importance for Efficient Multimodal Language Models**|Shuo Yang et.al.|[2610.08341](http://arxiv.org/abs/2610.08341)|N/A|
 |**2026-10-06**|**Quantum Entangled Multimodal Fusion Networks (QEMFN): Resource-Aware Hybrid Vision-Language Fusion via Trainable Entanglement**|Srikar Alla et.al.|[2610.08216](http://arxiv.org/abs/2610.08216)|N/A|
-|**2026-10-05**|**MemPilot: Orchestrating On-Demand Multimodal Memory Curation for LLM Agents**|Haozhen Zhang et.al.|[2610.06830](http://arxiv.org/abs/2610.06830)|N/A|
-|**2026-10-05**|**Large Language Model-Guided Discovery of Weight-Five Bivariate Bicycle Codes**|Juan Cruz-Benito et.al.|[2610.06623](http://arxiv.org/abs/2610.06623)|N/A|
-|**2026-10-05**|**FrontVeg V2: A Training-Free Software Framework for Foreground-Aware Zero-Shot Plant Trait Segmentation in High-Resolution Images of Trellised Crops**|Abdoul Djalil Ousseini Hamza et.al.|[2610.06575](http://arxiv.org/abs/2610.06575)|N/A|
-|**2026-10-05**|**MarvisNav: Making Memory Visible on Route Choices for Zero-Shot Object Navigation**|Jincheng Wang et.al.|[2610.06510](http://arxiv.org/abs/2610.06510)|N/A|
-|**2026-10-05**|**Multimodal Safety Evaluation Should Measure Controllability Beyond Classification**|Junhyeong Park et.al.|[2610.06452](http://arxiv.org/abs/2610.06452)|N/A|
-|**2026-10-05**|**MTOR: Generalizable AI-Generated Video Detection with Multimodal Semantics and Temporal Over-Regularity**|Hang Wang et.al.|[2610.06378](http://arxiv.org/abs/2610.06378)|N/A|
-|**2026-10-05**|**Multimodal Deep Survival Analysis for Sinkhole Susceptibility**|Lucas Yuan et.al.|[2610.06365](http://arxiv.org/abs/2610.06365)|N/A|
-|**2026-10-05**|**Encoded but Not in Control: Revealing the Grounding Gap in Vision-Language Robot Policies**|Shaohan Jiang et.al.|[2610.06235](http://arxiv.org/abs/2610.06235)|N/A|
 |**2026-12-03**|**SurgPIS: Surgical-instrument-level Instances and Part-level Semantics for Weakly-supervised Part-aware Instance Segmentation**|Meng Wei et.al.|[2507.19592](http://arxiv.org/abs/2507.19592)|N/A|
 
