@@ -15,7 +15,7 @@ title: Object Detection & Segmentation
 
 ## Object Detection & Segmentation
 
-_Select paper in 2026.10.06 - 2026.12.03_
+_Select paper in 2026.10.07 - 2026.12.04_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -97,14 +97,5 @@ _Select paper in 2026.10.06 - 2026.12.03_
 |**2026-10-07**|**HarnessIR: Harnessing Multimodal Foundation Models for Universal Real-World Image Restoration**|Xiangtao Kong et.al.|[2610.10133](http://arxiv.org/abs/2610.10133)|N/A|
 |**2026-10-07**|**Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions**|Bojun Yang et.al.|[2610.09941](http://arxiv.org/abs/2610.09941)|N/A|
 |**2026-10-07**|**FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification**|Ankita Das et.al.|[2610.09907](http://arxiv.org/abs/2610.09907)|N/A|
-|**2026-10-06**|**SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning**|Hairong Yin et.al.|[2610.08713](http://arxiv.org/abs/2610.08713)|N/A|
-|**2026-10-06**|**A Swarm-Coordinated Multi-Robot System for Early Stress Detection in Agricultural Rows Using Multimodal Leaf Sensing**|Rishi Gupta et.al.|[2610.08603](http://arxiv.org/abs/2610.08603)|N/A|
-|**2026-10-06**|**Sparse2comm: Towards Robust Cooperative 3D Object Detection**|Lei Yang et.al.|[2610.08573](http://arxiv.org/abs/2610.08573)|N/A|
-|**2026-10-06**|**Beyond Perturbation Magnitude: Direction-Dependent Responses in Multimodal Geometric Representations**|Yongsheng Luo et.al.|[2610.08533](http://arxiv.org/abs/2610.08533)|N/A|
-|**2026-10-06**|**AssemState: Manual and Physical-State-Guided Reasoning for Zero-shot Furniture Assembly**|Zhiyuan Qi et.al.|[2610.08446](http://arxiv.org/abs/2610.08446)|N/A|
-|**2026-10-06**|**GeoPID: Decomposing and Steering Visual Information in Vision-Language Models**|Seulgi Kim et.al.|[2610.08401](http://arxiv.org/abs/2610.08401)|N/A|
-|**2026-10-06**|**Event-Driven Proactive Robot Assistance through Vision-Language Reasoning**|Fengkai Liu et.al.|[2610.08344](http://arxiv.org/abs/2610.08344)|N/A|
-|**2026-10-06**|**DIPrune: Task-Aware Token Pruning with Dual Importance for Efficient Multimodal Language Models**|Shuo Yang et.al.|[2610.08341](http://arxiv.org/abs/2610.08341)|N/A|
-|**2026-10-06**|**Quantum Entangled Multimodal Fusion Networks (QEMFN): Resource-Aware Hybrid Vision-Language Fusion via Trainable Entanglement**|Srikar Alla et.al.|[2610.08216](http://arxiv.org/abs/2610.08216)|N/A|
 |**2026-12-03**|**SurgPIS: Surgical-instrument-level Instances and Part-level Semantics for Weakly-supervised Part-aware Instance Segmentation**|Meng Wei et.al.|[2507.19592](http://arxiv.org/abs/2507.19592)|N/A|
 
