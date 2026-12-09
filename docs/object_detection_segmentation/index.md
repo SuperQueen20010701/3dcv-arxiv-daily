@@ -15,7 +15,7 @@ title: Object Detection & Segmentation
 
 ## Object Detection & Segmentation
 
-_Select paper in 2026.10.08 - 2026.12.07_
+_Select paper in 2026.10.09 - 2026.12.08_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -78,14 +78,5 @@ _Select paper in 2026.10.08 - 2026.12.07_
 |**2026-10-09**|**MHR-Router: Multimodal Heterogeneous Retrieval-Enhanced Adaptive Routing for VLM Inference**|Wenjuan Zhu et.al.|[2610.13278](http://arxiv.org/abs/2610.13278)|N/A|
 |**2026-10-09**|**Jag: Direct Box Prediction for Efficient Visual Grounding**|Xiuyuan Zhu et.al.|[2610.13239](http://arxiv.org/abs/2610.13239)|N/A|
 |**2026-10-09**|**Complexity-Calibrated Reconstruction Discrepancy for No-Reference Point Cloud Quality Assessment**|Haocheng Wu et.al.|[2610.13219](http://arxiv.org/abs/2610.13219)|N/A|
-|**2026-10-08**|**OneSearch-VL: Unified Multimodal Deep Research Agent for Image and Video**|Hongyu Li et.al.|[2610.12419](http://arxiv.org/abs/2610.12419)|N/A|
-|**2026-10-08**|**WOVEN: Weaving Visual World Modeling into Multimodal LLMs**|Zheyu Fan et.al.|[2610.12417](http://arxiv.org/abs/2610.12417)|N/A|
-|**2026-10-08**|**HRIL: Learning Multimodal Synergy via Higher-Order Tensor Modeling**|Qun Dai et.al.|[2610.12393](http://arxiv.org/abs/2610.12393)|N/A|
-|**2026-10-08**|**GeoReform: Reflective Formalization Evolution for Multimodal Geometry Problem Solving**|Jialu Wang et.al.|[2610.12391](http://arxiv.org/abs/2610.12391)|N/A|
-|**2026-10-08**|**Long Text to Predictive Features: LLM-Guided Blockwise Feature Engineering via Executable Program Search**|Ziming Dai et.al.|[2610.12390](http://arxiv.org/abs/2610.12390)|N/A|
-|**2026-10-08**|**Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models**|Hongxing Li et.al.|[2610.12355](http://arxiv.org/abs/2610.12355)|N/A|
-|**2026-10-08**|**EgoVoice: Proactive Spoken Assistance from Egocentric Multimodal Streams**|Heeseung Kim et.al.|[2610.12248](http://arxiv.org/abs/2610.12248)|N/A|
-|**2026-10-08**|**From Language to Motion: Task-Conditioned Focal-Stack Trajectory Integration for Microscopic Robots**|Junjie Xie et.al.|[2610.12241](http://arxiv.org/abs/2610.12241)|N/A|
-|**2026-10-08**|**OA-MAP: Evidence-Grounded Multi-Agent Multimodal Framework for Interpretable Knee Osteoarthritis Progression**|Sixu Chen et.al.|[2610.12134](http://arxiv.org/abs/2610.12134)|N/A|
 |**2026-12-03**|**SurgPIS: Surgical-instrument-level Instances and Part-level Semantics for Weakly-supervised Part-aware Instance Segmentation**|Meng Wei et.al.|[2507.19592](http://arxiv.org/abs/2507.19592)|N/A|
 
