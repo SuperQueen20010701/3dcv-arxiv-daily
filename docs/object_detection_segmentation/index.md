@@ -15,7 +15,7 @@ title: Object Detection & Segmentation
 
 ## Object Detection & Segmentation
 
-_Select paper in 2026.10.09 - 2026.12.08_
+_Select paper in 2026.10.10 - 2026.12.09_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -68,15 +68,5 @@ _Select paper in 2026.10.09 - 2026.12.08_
 |**2026-10-13**|**Teacher-Guided Tool Learning for Small Language Models via Bidirectional KL Constraints**|Haoxuan Gao et.al.|[2610.18459](http://arxiv.org/abs/2610.18459)|N/A|
 |**2026-10-13**|**Thinker-WM: A Unified World Model with Shared Multimodal Representations for Embodied Intelligence**| Thinker Team et.al.|[2610.18447](http://arxiv.org/abs/2610.18447)|N/A|
 |**2026-10-13**|**Augmenting Real-time Visualization in Minimally Invasive Surgery with Particle Filtering and Depth-Aware Occlusion Handling**|Anuska Sarkar et.al.|[2610.18422](http://arxiv.org/abs/2610.18422)|N/A|
-|**2026-10-09**|**Images Talk Back: Guiding MMDiTs by Suppressing Image-to-Text Feedback**|Yucheng Yang et.al.|[2610.13941](http://arxiv.org/abs/2610.13941)|N/A|
-|**2026-10-09**|**UkrMeme: Multimodal Explainable Persuasion Detection in Ukrainian Memes**|Nazar Andrushko et.al.|[2610.13783](http://arxiv.org/abs/2610.13783)|N/A|
-|**2026-10-09**|**SeoulMMOD: A Large-Scale Multimodal Origin-Destination Flow Benchmark**|Taeyoung Yu et.al.|[2610.13730](http://arxiv.org/abs/2610.13730)|N/A|
-|**2026-10-09**|**CUBE: Class-conditioned Unknown Boundary Evidence for Open-Set Insect Species Recognition**|Hao Tan et.al.|[2610.13610](http://arxiv.org/abs/2610.13610)|N/A|
-|**2026-10-09**|**S-Space: Exploring Spatial Workspace in Multimodal Language Models**|Zhiyuan Shi et.al.|[2610.13527](http://arxiv.org/abs/2610.13527)|N/A|
-|**2026-10-09**|**Retrieval-Augmented Multimodal Language Model with Heterogeneous Evidence Integration for Clinical Prognosis**|Hamza Shafiq et.al.|[2610.13510](http://arxiv.org/abs/2610.13510)|N/A|
-|**2026-10-09**|**PartiGen: Part-Aware Representations for Language-Conditioned Humanoid Motion Generation**|Chuxuan Huang et.al.|[2610.13373](http://arxiv.org/abs/2610.13373)|N/A|
-|**2026-10-09**|**MHR-Router: Multimodal Heterogeneous Retrieval-Enhanced Adaptive Routing for VLM Inference**|Wenjuan Zhu et.al.|[2610.13278](http://arxiv.org/abs/2610.13278)|N/A|
-|**2026-10-09**|**Jag: Direct Box Prediction for Efficient Visual Grounding**|Xiuyuan Zhu et.al.|[2610.13239](http://arxiv.org/abs/2610.13239)|N/A|
-|**2026-10-09**|**Complexity-Calibrated Reconstruction Discrepancy for No-Reference Point Cloud Quality Assessment**|Haocheng Wu et.al.|[2610.13219](http://arxiv.org/abs/2610.13219)|N/A|
 |**2026-12-03**|**SurgPIS: Surgical-instrument-level Instances and Part-level Semantics for Weakly-supervised Part-aware Instance Segmentation**|Meng Wei et.al.|[2507.19592](http://arxiv.org/abs/2507.19592)|N/A|
 
