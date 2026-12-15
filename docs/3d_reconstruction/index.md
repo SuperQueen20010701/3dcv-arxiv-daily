@@ -15,10 +15,14 @@ title: 3D Reconstruction
 
 ## 3D Reconstruction
 
-_Select paper in 2026.10.14 - 2026.12.11_
+_Select paper in 2026.10.15 - 2026.12.14_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction**|Lei Yang et.al.|[2612.22443](http://arxiv.org/abs/2612.22443)|N/A|
+|**2026-12-14**|**GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction**|Qianliang Wu et.al.|[2612.22227](http://arxiv.org/abs/2612.22227)|N/A|
+|**2026-12-13**|**High-Speed Human Reconstruction with Events and Frames**|Samuel Francis Wallace et.al.|[2612.20969](http://arxiv.org/abs/2612.20969)|N/A|
+|**2026-12-11**|**VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization**|Yuze Du et.al.|[2612.19402](http://arxiv.org/abs/2612.19402)|N/A|
 |**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375](http://arxiv.org/abs/2612.18375)|N/A|
 |**2026-12-10**|**PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents**|Yuxuan Xue et.al.|[2612.17240](http://arxiv.org/abs/2612.17240)|N/A|
 |**2026-12-10**|**Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory**|Pradyumna YM et.al.|[2612.17158](http://arxiv.org/abs/2612.17158)|N/A|
@@ -165,7 +169,4 @@ _Select paper in 2026.10.14 - 2026.12.11_
 |**2026-10-15**|**Motion- and Gravity-Aware Feedforward 3D Reconstruction**|Shiyao Qian et.al.|[2610.22177](http://arxiv.org/abs/2610.22177)|N/A|
 |**2026-10-15**|**GeoPano: Towards Geometrically Accurate 3D Reconstruction from a Single Panorama**|Jing OU et.al.|[2610.21297](http://arxiv.org/abs/2610.21297)|N/A|
 |**2026-10-19**|**RoboCloth: A Large-Scale Real Cloth Material Dataset for Neural Reflectance Reconstruction**|Zhen Li et.al.|[2610.21090](http://arxiv.org/abs/2610.21090)|N/A|
-|**2026-10-14**|**Why 3D Reconstruction Breaks Down on Under-Ice AUV Video, and How to Predict It**|Ana-Ştefania Kogălniceanu et.al.|[2610.19993](http://arxiv.org/abs/2610.19993)|N/A|
-|**2026-10-14**|**MicroSDF: Microfacet-Driven Hybrid Neural SDFs for Mixed-Reflectance Surface Reconstruction**|Lejia Ye et.al.|[2610.19681](http://arxiv.org/abs/2610.19681)|N/A|
-|**2026-10-14**|**MagicGarment: Benchmarking Single-Image Standalone 3D Garment Reconstruction**|Jia Chen et.al.|[2610.19623](http://arxiv.org/abs/2610.19623)|N/A|
 
