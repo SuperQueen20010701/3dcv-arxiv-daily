@@ -15,7 +15,7 @@ title: Object Detection & Segmentation
 
 ## Object Detection & Segmentation
 
-_Select paper in 2026.10.16 - 2026.12.15_
+_Select paper in 2026.10.17 - 2026.12.16_
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -28,15 +28,5 @@ _Select paper in 2026.10.16 - 2026.12.15_
 |**2026-10-19**|**HGASurv: Hierarchical Granularity-Aware Integration for Multimodal Survival Prediction**|Peike Yu et.al.|[2610.26357](http://arxiv.org/abs/2610.26357)|N/A|
 |**2026-10-19**|**Towards More Granular Reasoning: Mapping the DSA Transparency Database Taxonomy to Platform Terms and Conditions Using Large Language Models**|Alyson Ranucci et.al.|[2610.26226](http://arxiv.org/abs/2610.26226)|N/A|
 |**2026-10-19**|**Data-Efficient Learning from Demonstration for Humanoid Robots via Feature-Level Perception and Prompt-Based Object Detection**|Keyhan Rayati et.al.|[2610.26170](http://arxiv.org/abs/2610.26170)|N/A|
-|**2026-10-16**|**MOSS: Multimodal Origami Swamp Robot System**|T. Lan et.al.|[2610.23813](http://arxiv.org/abs/2610.23813)|N/A|
-|**2026-10-16**|**FedRAPP: Federated Test-Time Prompt Tuning for Vision-Language Models with Reliability-Aware Prompt Personalization**|Syed Md. Ahnaf Hasan et.al.|[2610.23705](http://arxiv.org/abs/2610.23705)|N/A|
-|**2026-10-16**|**FlexPart: Text-Controlled Semantics-Aware 3D Part Segmentation at Flexible Granularity**|Yiqun Zhao et.al.|[2610.23659](http://arxiv.org/abs/2610.23659)|N/A|
-|**2026-10-16**|**Not Every Mention Is a Claim: Rethinking Object Hallucination Detection in Vision-Language Models**|Hsin-Ling Hsu et.al.|[2610.23610](http://arxiv.org/abs/2610.23610)|N/A|
-|**2026-10-16**|**ADA 2025: A Multimodal Dataset for Water-Deficit Stress Detection in Sugar Beets**|Piper Powell et.al.|[2610.23609](http://arxiv.org/abs/2610.23609)|N/A|
-|**2026-10-16**|**HydraLLM: Adaptive Width Slicing for Elastic Text and Vision-Language Models**|Oscar Kemme et.al.|[2610.23455](http://arxiv.org/abs/2610.23455)|N/A|
-|**2026-10-16**|**mmPencil: Toward Writing-Style-Independent In-Air Handwriting Recognition via mmWave Radar and Large Vision-Language Model**|Yifan Guo et.al.|[2610.23419](http://arxiv.org/abs/2610.23419)|N/A|
-|**2026-10-16**|**FloodVLM-Pix: Language-Guided Pixel-Level Flood Understanding**|Chengyang Zhang et.al.|[2610.23377](http://arxiv.org/abs/2610.23377)|N/A|
-|**2026-10-16**|**CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models**|Eunju Park et.al.|[2610.23324](http://arxiv.org/abs/2610.23324)|N/A|
-|**2026-10-16**|**Beyond Reward Scoring: Online Multi-Agent Preference Learning for Multimodal Response Generation**|Ziyun Zou et.al.|[2610.23256](http://arxiv.org/abs/2610.23256)|N/A|
 |**2026-12-03**|**SurgPIS: Surgical-instrument-level Instances and Part-level Semantics for Weakly-supervised Part-aware Instance Segmentation**|Meng Wei et.al.|[2507.19592](http://arxiv.org/abs/2507.19592)|N/A|
 
